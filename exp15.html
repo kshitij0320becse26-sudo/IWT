@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Portal</title>
+<style>
+body { margin: 0; font-size: 1.1em; }
+header { background-color: darkred; color: white; text-align: center; padding: 2vh; }
+.news { display: flex; }
+.box { width: 33%; padding: 2%; border: 1px solid gray; box-sizing: border-box; }
+
+/* Tablet */
+@media (max-width: 800px) {
+  .news { flex-wrap: wrap; }
+  .box { width: 50%; }
+}
+/* Mobile */
+@media (max-width: 500px) {
+  .box { width: 100%; }
+  header { background-color: darkgreen; }
+}
+</style>
+</head>
+<body>
+<header><h1>Daily News</h1></header>
+<div class="news">
+<div class="box"><h3>Sports</h3><p>India wins the match.</p></div>
+<div class="box"><h3>Education</h3><p>New course starts next month.</p></div>
+<div class="box"><h3>Weather</h3><p>Sunny day expected.</p></div>
+</div>
+</body>
+</html>

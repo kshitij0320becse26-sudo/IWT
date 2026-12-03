@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile</title>
+<style>
+body { color: navy; font-family: Arial; }   /* inheritance */
+h1 { color: green; }                         /* element selector */
+.info { background-color: lightyellow; }     /* class selector */
+#name { color: red; font-size: 24px; }       /* ID selector */
+input[type="text"] { border: 2px solid blue; } /* attribute selector */
+p.info { color: brown; }                     /* combined selector */
+p { color: black; }                          /* low specificity */
+</style>
+</head>
+<body>
+<h1>Student Profile</h1>
+<p id="name">Student Name</p>
+<p class="info">Roll No: 1234567890</p>
+<p class="info">Branch: B.E. CSE</p>
+<p>This paragraph uses the simple element selector.</p>
+<div>This text inherits navy color from body.</div>
+<br>
+Enter city: <input type="text">
+</body>
+</html>

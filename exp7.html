@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Validation</title>
+</head>
+<body>
+<h1>Registration Form with Validation</h1>
+<form action="#" method="post">
+Name: <input type="text" name="name" required minlength="3" maxlength="20"><br><br>
+Email: <input type="email" name="email" required><br><br>
+Password: <input type="password" name="pass" required minlength="6"><br><br>
+Mobile No.: <input type="text" name="mobile" pattern="[0-9]{10}" title="Enter 10 digit number" required><br><br>
+Age: <input type="number" name="age" min="17" max="30" required><br><br>
+Date of Birth: <input type="date" name="dob" required><br><br>
+<input type="submit" value="Register">
+</form>
+</body>
+</html>
