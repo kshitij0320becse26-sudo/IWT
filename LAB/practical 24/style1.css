@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+}
+.banner {
+  background-color: #0d6efd;
+  color: white;
+  padding: 40px 10px;
+}
+.card img {
+  height: 150px;
+  object-fit: cover;
+}
+@media (max-width: 576px) {
+  .banner h1 { font-size: 22px; }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Classes</title>
+<style>
+a:hover { color: red; }
+a:visited { color: purple; }
+button:hover { background-color: lightgreen; }
+input:focus { background-color: lightyellow; }
+li:first-child { font-weight: bold; }
+li:nth-child(even) { color: blue; }
+p::first-letter { font-size: 30px; color: red; }
+h2::before { content: "★ "; color: orange; }
+h2::after { content: " ★"; color: orange; }
+</style>
+</head>
+<body>
+<h2>Pseudo Elements Demo</h2>
+<p>This paragraph has a big first letter using the first-letter pseudo-element.</p>
+<ul>
+<li>First item</li>
+<li>Second item</li>
+<li>Third item</li>
+<li>Fourth item</li>
+</ul>
+<a href="https://www.chitkara.edu.in">Hover over this link</a><br><br>
+<button>Hover over me</button><br><br>
+<input type="text" placeholder="Click here (focus)">
+</body>
+</html>
