@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Animation</title>
+<style>
+img {
+  transition: transform 0.5s;
+}
+img:hover {
+  transform: scale(1.3) rotate(10deg);
+}
+button {
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  transition: background-color 0.5s;
+}
+button:hover {
+  background-color: green;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  animation: move 3s infinite alternate;
+}
+@keyframes move {
+  from { left: 0px; background-color: red; }
+  to { left: 300px; background-color: yellow; }
+}
+</style>
+</head>
+<body>
+<h1>Transforms, Transitions and Animations</h1>
+<img src="img2.jpg" alt="Sample" width="200" height="130">
+<br><br>
+<button>Hover Me</button>
+<br><br>
+<div class="box"></div>
+</body>
+</html>
